@@ -48,7 +48,7 @@ Kiírjuk az első majd a második számjegyét a hőmérsékletnek
 
 ` if((digitalRead(gomb)==HIGH) || ((temp>15 && temp<25) && (analogRead(nedvesseg)<200) && (analogRead(fenyerzekelo)<200)) ){
   digitalWrite(motor, HIGH); }`
-A gomb lenyomására **VAGY** 15 és 25 közötti, száraz talaj, gyenge fény mellet beindítja a motort
+A gomb lenyomására **VAGY** 15 és 25 közötti hőmérséklet, száraz talaj, gyenge fény mellet beindítja a motort
 
 `else{
   digitalWrite(motor, LOW); }`
