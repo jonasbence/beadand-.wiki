@@ -29,10 +29,10 @@ TM1637.ccp
 Arduino IDE
 
 ## Program leírása:
-`
-int fenyerzekelo = A2;
-int gomb = A5;
-int nedvesseg = A1;`
+
+`int fenyerzekelo = A2;`
+`int gomb = A5;`
+`int nedvesseg = A1;`
 Megadjuk a bemeneteket
 
 `int motor = 6;`
@@ -41,9 +41,9 @@ Kimenet
 `dht.begin();`
 Elindul a hőmérséklet figyelés
 
-` int temp = dht.readTemperature();  
- int digitoneT = temp / 10;
- int digittwoT = temp % 10;`
+`int temp = dht.readTemperature();`
+`int digitoneT = temp / 10;`
+`int digittwoT = temp % 10;`
 Kiírjuk az első majd a második számjegyét a hőmérsékletnek
 
 ` if((digitalRead(gomb)==HIGH) || ((temp>15 && temp<25) && (analogRead(nedvesseg)<200) && (analogRead(fenyerzekelo)<200)) ){
