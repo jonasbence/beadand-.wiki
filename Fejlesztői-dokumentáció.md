@@ -18,3 +18,10 @@ Egy automata és kézileg is vezérelhető locsoló, ami megfelelő hőmérsékl
 
 ## Áramköri rajz
 ![Kötési rajz](Kötés.png)
+
+## Használt könyvtárak:
+dth.h
+dht.ccp
+TM1637.h
+TM1637.ccp
+
