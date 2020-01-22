@@ -17,7 +17,7 @@ Egy automata és kézileg is vezérelhető locsoló, ami megfelelő hőmérsékl
 * Talajnedvesség érzékelő
 
 ## Áramköri rajz
-![Kötési rajz](Kötés.png)
+![asd](Külső.jpg)
 
 ## Használt könyvtárak:
 dth.h
