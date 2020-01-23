@@ -1,5 +1,5 @@
 # A projekt:
-Egy automata és kézileg is vezérelhető locsoló, ami megfelelő hőmérsékletben, ideális fényviszonyok mellet öntözi a növényeinket.
+Egy automata és akár manuálisan is vezérelhető locsoló rendszer, ami megfelelő hőmérsékleten, ideális fényviszonyok mellet öntözi a növényeinket.
 
 ## Funkciók:
 * Hőmérséklet érzékelés és kijelzés 0-tól 50C°-ig
